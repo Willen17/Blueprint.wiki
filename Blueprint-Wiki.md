@@ -1,5 +1,19 @@
 Welcome to the Blueprint wiki!
 
+## Tech stack
+
+Front/back-end: ``NextJS``
+
+Database: ``firebase``
+
+Canvas library: ``Konva``
+
+Icon library: ``Tabler-icons``
+
+Component library: ``Material Ui``
+
+Deploy: ``Vercel``
+
 ## Coordinator
 
 William Saar [Github](https://github.com/Willen17)
