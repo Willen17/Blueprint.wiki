@@ -12,4 +12,4 @@ https://docs.google.com/document/d/1Zh2E74aESAOxRu1eXRbQzAplVyAmqx8t2cJEtg02Nog/
 
 Project plan: https://docs.google.com/document/d/1G7hMLdlnkUXowx8fYuy5lVJ1YO4tsJFBhukUeql2j0Q/edit?usp=sharing
 
-[Daily documnetation](https://docs.google.com/document/d/1K6ckVO63UwNW4AA1dIukyDBA3La7mSQeKWugkiV39KA/edit?usp=sharing)
+[Daily documentation](https://docs.google.com/document/d/1K6ckVO63UwNW4AA1dIukyDBA3La7mSQeKWugkiV39KA/edit?usp=sharing)
