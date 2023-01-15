@@ -28,9 +28,10 @@ Project plan: https://docs.google.com/document/d/1G7hMLdlnkUXowx8fYuy5lVJ1YO4tsJ
 
 [Daily documentation](https://docs.google.com/document/d/1K6ckVO63UwNW4AA1dIukyDBA3La7mSQeKWugkiV39KA/edit?usp=sharing)
 
-## Checklist for release 🪣 ([Original doc](https://docs.google.com/document/d/1OroVJTCF1jFSzlVlyOQqX7mhtAN6-FFgZQZBgR-IX4M/edit#)) 
+## Checklist for release 🪣 
+[Original doc](https://docs.google.com/document/d/1OroVJTCF1jFSzlVlyOQqX7mhtAN6-FFgZQZBgR-IX4M/edit#)
 
-**Lansering:**
+**Lansering**
 - [ ] Lägg till en Fav.icon.
 - [ ] Använd https (SSL). Gratis med [Let’s Encrypt SSL certifikat](https://letsencrypt.org/sv/).
 - [ ] Bekräfta att 404 sidan visas (kan vara enklare).
